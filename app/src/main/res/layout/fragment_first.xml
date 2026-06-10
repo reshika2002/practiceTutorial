@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".firstFragment"
+    android:gravity="center">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="24sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- TODO: Update blank fragment layout -->
+
+
+    <com.example.practice.CustomButton
+        android:id="@+id/myCustomButton1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go to Screen 2"
+        android:textColor="#ffffff"
+        android:background="#FF5722"
+        android:gravity="center"
+        android:layout_marginTop="20dp" />
+
+    <com.example.practice.CustomButton
+        android:id="@+id/myCustomButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go to Screen 3"
+        android:layout_below="@+id/myCustomButton1"
+        android:textColor="#ffffff"
+        android:gravity="center"
+        android:background="#FF5722"
+        android:layout_marginTop="20dp" />
+
+
+</LinearLayout>
